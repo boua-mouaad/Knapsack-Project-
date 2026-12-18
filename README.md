@@ -25,8 +25,4 @@ Experimental study of the **0/1 Knapsack** and **Fractional Knapsack** problems 
 - `results/` — Benchmark CSV outputs, summary tables, and generated charts
 - `Rapport-Knapsack.docx` — Full experimental report
 
-## Build
 
-```powershell
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release
