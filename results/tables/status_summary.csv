@@ -1,0 +1,9 @@
+algorithm,OK,OUT_OF_MEMORY,TIMEOUT
+bfs,104,15,1
+dfs_iter,110,0,10
+dfs_rec,111,0,9
+dp_bu,375,65,0
+dp_td,365,65,10
+greedy_ratio,440,0,0
+greedy_val,440,0,0
+greedy_wt,440,0,0

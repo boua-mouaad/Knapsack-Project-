@@ -1,0 +1,14 @@
+# CMake / build folders
+build/
+cmake-build-*/
+*.exe
+*.o
+
+# Large datasets
+data/
+items_n*.csv
+instances_n*.csv
+
+# Python cache
+__pycache__/
+.venv/
